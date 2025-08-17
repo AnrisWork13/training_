@@ -1,0 +1,59 @@
+# --- Python / env ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Notebooks cache ---
+.ipynb_checkpoints/
+
+# --- Data & outputs (keep placeholders) ---
+data/**/*
+!data/.gitkeep
+datasets/**/*
+!datasets/.gitkeep
+outputs/**/*
+!outputs/.gitkeep
+models/**/*
+!models/.gitkeep
+checkpoints/**/*
+!checkpoints/.gitkeep
+logs/**/*
+!logs/.gitkeep
+
+# If you want to keep small CSVs, comment these out.
+data/**/*.csv
+datasets/**/*.csv
+data/**/*.{parquet,feather,zip,tar,gz,7z}
+datasets/**/*.{parquet,feather,zip,tar,gz,7z}
+
+# --- Large ML artifacts ---
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+*.tflite
+*.pb
+*.npz
+*.npy
+
+# --- Experiment trackers ---
+mlruns/
+wandb/
+tensorboard/
+runs/
+
+# --- Misc cache ---
+*.cache/
+.cache/
